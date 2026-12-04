@@ -1,0 +1,3 @@
+Môi trường ảo Python (virtual environment) giúp cô lập các gói thư viện giữa các dự án. Tạo môi trường ảo bằng lệnh python -m venv .venv. Mỗi dự án có thể sử dụng phiên bản thư viện riêng mà không làm thay đổi các dự án khác.
+Trên Windows CMD, kích hoạt bằng .venv\Scripts\activate.bat. Trên Linux hoặc macOS, sử dụng source .venv/bin/activate. Lệnh deactivate thoát khỏi môi trường ảo. Không bắt buộc kích hoạt nếu gọi trực tiếp trình thông dịch trong môi trường.
+Pip là công cụ cài đặt gói Python. Cài một gói bằng python -m pip install requests. Lệnh python -m pip list hiển thị các gói đã cài. Xuất danh sách phiên bản thư viện bằng python -m pip freeze > requirements.txt. Cài từ danh sách bằng python -m pip install -r requirements.txt.

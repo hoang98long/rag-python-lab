@@ -1,0 +1,3 @@
+Python phân biệt lỗi cú pháp và ngoại lệ phát sinh trong khi thực thi. Ví dụ chia một số cho 0 gây ZeroDivisionError. Truy cập biến chưa được định nghĩa có thể gây NameError. Khối try chứa các câu lệnh cần theo dõi ngoại lệ.
+Khối except bắt ngoại lệ thuộc loại được chỉ định. Có thể sử dụng nhiều nhánh except để xử lý các loại lỗi khác nhau. Nên bắt ngoại lệ cụ thể thay vì bắt tất cả một cách tùy tiện. Khối else chạy khi khối try hoàn thành mà không phát sinh ngoại lệ.
+Khối finally chạy khi rời khỏi câu lệnh try, kể cả khi ngoại lệ xảy ra trong điều kiện thực thi thông thường. Nó thường dùng để dọn dẹp tài nguyên. Lệnh raise cho phép chủ động phát sinh hoặc phát sinh lại ngoại lệ. Có thể tạo loại ngoại lệ riêng bằng lớp kế thừa Exception.

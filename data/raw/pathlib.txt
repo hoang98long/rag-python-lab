@@ -1,0 +1,3 @@
+Module pathlib cung cấp cách làm việc với đường dẫn theo hướng đối tượng. Sử dụng from pathlib import Path để nhập lớp Path. Path.cwd() trả về thư mục làm việc hiện tại. Toán tử / cho phép nối các thành phần đường dẫn.
+Phương thức Path.exists() kiểm tra đường dẫn có tồn tại hay không. Phương thức is_file() kiểm tra tệp và is_dir() kiểm tra thư mục. Có thể tạo thư mục cha tự động bằng mkdir(parents=True, exist_ok=True).
+Phương thức read_text(encoding='utf-8') đọc nội dung văn bản. Phương thức write_text ghi chuỗi vào tệp và có thể ghi đè nội dung cũ. Phương thức glob('*.txt') tìm các tệp hoặc đường dẫn phù hợp mẫu trong thư mục; rglob('*.txt') tìm đệ quy ở các thư mục con. Thuộc tính suffix lấy phần mở rộng, name lấy tên cuối của đường dẫn.

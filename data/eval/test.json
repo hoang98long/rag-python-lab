@@ -1,0 +1,91 @@
+[
+  {
+    "id": "T1",
+    "question": "Thoát môi trường ảo bằng lệnh nào?",
+    "docs": [
+      "venv.txt"
+    ],
+    "evidence": [
+      "deactivate"
+    ],
+    "answer": "deactivate."
+  },
+  {
+    "id": "T2",
+    "question": "Hàm nào phân tích chuỗi JSON?",
+    "docs": [
+      "json.txt"
+    ],
+    "evidence": [
+      "json.loads"
+    ],
+    "answer": "json.loads."
+  },
+  {
+    "id": "T3",
+    "question": "Lỗi chia cho 0 trong Python tên gì?",
+    "docs": [
+      "errors.txt"
+    ],
+    "evidence": [
+      "ZeroDivisionError"
+    ],
+    "answer": "ZeroDivisionError."
+  },
+  {
+    "id": "T4",
+    "question": "Làm sao tạo thư mục cha tự động với pathlib?",
+    "docs": [
+      "pathlib.txt"
+    ],
+    "evidence": [
+      "mkdir(parents=True, exist_ok=True)"
+    ],
+    "answer": "Dùng mkdir(parents=True, exist_ok=True)."
+  },
+  {
+    "id": "T5",
+    "question": "Phương thức nào xác nhận giao dịch SQLite?",
+    "docs": [
+      "sqlite.txt"
+    ],
+    "evidence": [
+      "commit()"
+    ],
+    "answer": "commit()."
+  },
+  {
+    "id": "T6",
+    "question": "Đọc văn bản UTF-8 bằng pathlib và chuyển chuỗi JSON sang đối tượng thế nào?",
+    "docs": [
+      "pathlib.txt",
+      "json.txt"
+    ],
+    "evidence": [
+      "read_text(encoding='utf-8')",
+      "json.loads"
+    ],
+    "answer": "read_text rồi json.loads."
+  },
+  {
+    "id": "T7",
+    "question": "Ai đặt chân lên Mặt Trăng đầu tiên?",
+    "docs": [],
+    "evidence": [],
+    "answer": "Không đủ thông tin trong tài liệu."
+  },
+  {
+    "id": "T8",
+    "question": "Giá cổ phiếu của Python hôm nay?",
+    "docs": [],
+    "evidence": [],
+    "answer": "Không đủ thông tin trong tài liệu."
+  },
+  {
+    "id": "T9",
+    "question": "SQLite dùng bao nhiêu GPU để fine-tune?",
+    "docs": [],
+    "evidence": [],
+    "answer": "Không đủ thông tin trong tài liệu."
+  }
+]

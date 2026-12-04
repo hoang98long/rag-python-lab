@@ -1,0 +1,7 @@
+{
+  "venv.txt": "https://docs.python.org/3.11/tutorial/venv.html",
+  "errors.txt": "https://docs.python.org/3.11/tutorial/errors.html",
+  "json.txt": "https://docs.python.org/3.11/library/json.html",
+  "pathlib.txt": "https://docs.python.org/3.11/library/pathlib.html",
+  "sqlite.txt": "https://docs.python.org/3.11/library/sqlite3.html"
+}

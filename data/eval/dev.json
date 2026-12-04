@@ -1,0 +1,93 @@
+[
+  {
+    "id": "D1",
+    "question": "Làm thế nào tạo và kích hoạt môi trường ảo Python trên Windows CMD?",
+    "docs": [
+      "venv.txt"
+    ],
+    "evidence": [
+      "python -m venv .venv",
+      ".venv\\Scripts\\activate.bat"
+    ],
+    "answer": "Tạo bằng python -m venv .venv rồi kích hoạt bằng .venv\\Scripts\\activate.bat."
+  },
+  {
+    "id": "D2",
+    "question": "Làm sao ghi JSON giữ nguyên tiếng Việt?",
+    "docs": [
+      "json.txt"
+    ],
+    "evidence": [
+      "ensure_ascii=False",
+      "encoding='utf-8'"
+    ],
+    "answer": "Dùng ensure_ascii=False và mở tệp UTF-8."
+  },
+  {
+    "id": "D3",
+    "question": "Khối finally dùng để làm gì?",
+    "docs": [
+      "errors.txt"
+    ],
+    "evidence": [
+      "dọn dẹp tài nguyên"
+    ],
+    "answer": "Dọn dẹp tài nguyên khi rời try."
+  },
+  {
+    "id": "D4",
+    "question": "Cách tìm đệ quy các tệp txt?",
+    "docs": [
+      "pathlib.txt"
+    ],
+    "evidence": [
+      "rglob('*.txt')"
+    ],
+    "answer": "Dùng rglob."
+  },
+  {
+    "id": "D5",
+    "question": "Làm thế nào tránh SQL injection khi execute?",
+    "docs": [
+      "sqlite.txt"
+    ],
+    "evidence": [
+      "placeholder dấu hỏi (?)"
+    ],
+    "answer": "Truyền tham số riêng với placeholder."
+  },
+  {
+    "id": "D6",
+    "question": "Dùng pip xuất danh sách thư viện rồi tìm các tệp txt bằng pathlib như thế nào?",
+    "docs": [
+      "venv.txt",
+      "pathlib.txt"
+    ],
+    "evidence": [
+      "python -m pip freeze > requirements.txt",
+      "glob('*.txt')"
+    ],
+    "answer": "pip freeze và glob."
+  },
+  {
+    "id": "D7",
+    "question": "Thủ đô Canada là gì?",
+    "docs": [],
+    "evidence": [],
+    "answer": "Không đủ thông tin trong tài liệu."
+  },
+  {
+    "id": "D8",
+    "question": "Python huấn luyện GPT-4 bằng Transformer bao nhiêu lớp?",
+    "docs": [],
+    "evidence": [],
+    "answer": "Không đủ thông tin trong tài liệu."
+  },
+  {
+    "id": "D9",
+    "question": "SQLite có thuật toán mã hóa AES mặc định nào?",
+    "docs": [],
+    "evidence": [],
+    "answer": "Không đủ thông tin trong tài liệu."
+  }
+]
