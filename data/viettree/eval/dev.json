@@ -1,0 +1,136 @@
+[
+  {
+    "id": "VD1",
+    "question": "GreenSave mở mới kỳ hạn 12 tháng theo biểu hiện hành có lãi suất bao nhiêu?",
+    "answer": "5,30%/năm.",
+    "evidence": [
+      [
+        {
+          "source": "VietTree_Cam_nang_nghiep_vu_ngan_hang_gia_dinh.pdf",
+          "page": 17,
+          "section_id": "VT-TG-02",
+          "span": "12 tháng 5,10 5,30"
+        },
+        {
+          "source": "VietTree_Cam_nang_nghiep_vu_ngan_hang_gia_dinh.pdf",
+          "page": 17,
+          "section_id": "VT-TG-02",
+          "span": "được áp dụng 5,30%/năm trong kỳ hiện tại"
+        },
+        {
+          "source": "VietTree_Cam_nang_nghiep_vu_ngan_hang_gia_dinh.pdf",
+          "page": 47,
+          "section_id": "VT-QT-03",
+          "span": "GreenSave 12 tháng 5,10%/năm 5,30%/năm"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "VD2",
+    "question": "Khách Grow có số dư bình quân tháng 4,8 triệu đồng, cuối tháng 7 triệu, phải trả phí gói bao nhiêu?",
+    "answer": "22.000 đồng.",
+    "evidence": [
+      {
+        "source": "VietTree_Cam_nang_nghiep_vu_ngan_hang_gia_dinh.pdf",
+        "page": 8,
+        "section_id": "VT-KH-03",
+        "span": "vẫn phải trả 22.000 đồng"
+      }
+    ]
+  },
+  {
+    "id": "VD3",
+    "question": "Điều khoản VT-TT-05 quy định thời hạn tạo tra soát chuyển khoản bao lâu?",
+    "answer": "60 ngày lịch từ ngày giao dịch.",
+    "evidence": [
+      {
+        "source": "VietTree_Cam_nang_nghiep_vu_ngan_hang_gia_dinh.pdf",
+        "page": 15,
+        "section_id": "VT-TT-05",
+        "span": "trong 60 ngày lịch từ ngày giao dịch"
+      }
+    ]
+  },
+  {
+    "id": "VD4",
+    "question": "Khách S2 vừa kích hoạt thiết bị mới 4 giờ trước muốn chuyển 100 triệu qua Mobile, có được không? Nêu lý do và trần mỗi lệnh.",
+    "answer": "Không; 24 giờ đầu áp dụng S1, tối đa 20 triệu đồng/lệnh.",
+    "evidence": [
+      [
+        {
+          "source": "VietTree_Cam_nang_nghiep_vu_ngan_hang_gia_dinh.pdf",
+          "page": 25,
+          "section_id": "VT-NS-02",
+          "span": "trong thời gian này áp dụng S1"
+        },
+        {
+          "source": "VietTree_Cam_nang_nghiep_vu_ngan_hang_gia_dinh.pdf",
+          "page": 49,
+          "section_id": "VT-PL-01",
+          "span": "trong 24 giờ đầu áp dụng S1"
+        }
+      ],
+      [
+        {
+          "source": "VietTree_Cam_nang_nghiep_vu_ngan_hang_gia_dinh.pdf",
+          "page": 12,
+          "section_id": "VT-TT-03",
+          "span": "S1 Mobile 20.000.000 đồng"
+        },
+        {
+          "source": "VietTree_Cam_nang_nghiep_vu_ngan_hang_gia_dinh.pdf",
+          "page": 49,
+          "section_id": "VT-PL-01",
+          "span": "vượt trần 20 triệu/lệnh"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "VD5",
+    "question": "Hệ thống lõi nhóm A có mục tiêu RTO và RPO bao nhiêu?",
+    "answer": "RTO 2 giờ, RPO 15 phút.",
+    "evidence": [
+      {
+        "source": "VietTree_Cam_nang_nghiep_vu_ngan_hang_gia_dinh.pdf",
+        "page": 45,
+        "section_id": "VT-VH-02",
+        "span": "Nhóm A có RTO 2 giờ và RPO 15 phút"
+      }
+    ]
+  },
+  {
+    "id": "VD6",
+    "question": "Rút tiền GreenSave trước hạn một phần cần giữ lại tối thiểu bao nhiêu tiền gốc?",
+    "answer": "1 triệu đồng.",
+    "evidence": [
+      [
+        {
+          "source": "VietTree_Cam_nang_nghiep_vu_ngan_hang_gia_dinh.pdf",
+          "page": 19,
+          "section_id": "VT-TG-04",
+          "span": "số dư gốc còn lại tối thiểu 1 triệu đồng"
+        },
+        {
+          "source": "VietTree_Cam_nang_nghiep_vu_ngan_hang_gia_dinh.pdf",
+          "page": 49,
+          "section_id": "VT-PL-01",
+          "span": "số dư còn lại tối thiểu 1 triệu"
+        }
+      ]
+    ]
+  },
+  {
+    "id": "VD7",
+    "question": "Tỷ giá bán USD chính xác hôm nay của VietTree là bao nhiêu?",
+    "answer": "Không đủ thông tin trong tài liệu.",
+    "evidence": []
+  },
+  {
+    "id": "VD8",
+    "question": "Số hotline thật của ngân hàng VietTree là gì?",
+    "answer": "Không đủ thông tin trong tài liệu.",
+    "evidence": []
+  }
+]

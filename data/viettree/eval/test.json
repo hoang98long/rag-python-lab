@@ -1,0 +1,98 @@
+[
+  {
+    "id": "VT1",
+    "question": "Nhà giá mua 2,2 tỷ, thẩm định 2 tỷ. Trần khoản vay TreeHome theo LTV là bao nhiêu?",
+    "answer": "1,4 tỷ đồng theo trần LTV; không phải cam kết duyệt.",
+    "evidence": [
+      {
+        "source": "VietTree_Cam_nang_nghiep_vu_ngan_hang_gia_dinh.pdf",
+        "page": 30,
+        "section_id": "VT-TD-03",
+        "span": "Trần LTV là 70% trên giá thấp hơn giữa giá mua và giá thẩm định"
+      },
+      {
+        "source": "VietTree_Cam_nang_nghiep_vu_ngan_hang_gia_dinh.pdf",
+        "page": 30,
+        "section_id": "VT-TD-03",
+        "span": "Trần khoản vay theo LTV là 1,4 tỷ đồng"
+      }
+    ]
+  },
+  {
+    "id": "VT2",
+    "question": "Khách TreeHome đã hoàn thành 30 tháng, trả trước 200 triệu đồng gốc, phí bao nhiêu?",
+    "answer": "2 triệu đồng, chưa gồm lãi và khoản khác.",
+    "evidence": [
+      {
+        "source": "VietTree_Cam_nang_nghiep_vu_ngan_hang_gia_dinh.pdf",
+        "page": 32,
+        "section_id": "VT-TD-05",
+        "span": "Phí trả trước là 2 triệu đồng"
+      }
+    ]
+  },
+  {
+    "id": "VT3",
+    "question": "Một lệnh Business chuyển nhanh 600 triệu cần bao nhiêu người duyệt độc lập?",
+    "answer": "Hai người duyệt, không tính người lập lệnh.",
+    "evidence": [
+      {
+        "source": "VietTree_Cam_nang_nghiep_vu_ngan_hang_gia_dinh.pdf",
+        "page": 36,
+        "section_id": "VT-DN-03",
+        "span": "Lệnh chuyển nhanh 600 triệu đồng cần hai người duyệt độc lập"
+      }
+    ]
+  },
+  {
+    "id": "VT4",
+    "question": "Hồ sơ chi lương TreePayroll hoàn tất duyệt 14:10 ngày làm việc sẽ xử lý khi nào?",
+    "answer": "Phiên ngày làm việc kế tiếp.",
+    "evidence": [
+      {
+        "source": "VietTree_Cam_nang_nghiep_vu_ngan_hang_gia_dinh.pdf",
+        "page": 37,
+        "section_id": "VT-DN-04",
+        "span": "Nếu lô hoàn tất phê duyệt lúc 14:10, lô được đưa vào phiên ngày làm việc kế tiếp"
+      }
+    ]
+  },
+  {
+    "id": "VT5",
+    "question": "Hạn mức S2 tổng ngày Mobile tháng 10/2026 và sau 01/12/2026 khác nhau thế nào?",
+    "answer": "400 triệu đồng/ngày trong phiên bản 2.0, 500 triệu đồng/ngày trong 2.1.",
+    "evidence": [
+      {
+        "source": "VietTree_Cam_nang_nghiep_vu_ngan_hang_gia_dinh.pdf",
+        "page": 47,
+        "section_id": "VT-QT-03",
+        "span": "S2 trần ngày Mobile 400 triệu đồng 500 triệu đồng"
+      }
+    ]
+  },
+  {
+    "id": "VT6",
+    "question": "Khách không đồng ý kết quả khiếu nại có bao nhiêu ngày để yêu cầu xem xét lại?",
+    "answer": "30 ngày lịch từ ngày nhận kết luận.",
+    "evidence": [
+      {
+        "source": "VietTree_Cam_nang_nghiep_vu_ngan_hang_gia_dinh.pdf",
+        "page": 40,
+        "section_id": "VT-CS-02",
+        "span": "trong 30 ngày lịch từ ngày nhận kết luận"
+      }
+    ]
+  },
+  {
+    "id": "VT7",
+    "question": "Tên CEO thật của VietTree là gì?",
+    "answer": "Không đủ thông tin trong tài liệu.",
+    "evidence": []
+  },
+  {
+    "id": "VT8",
+    "question": "Dự báo chính xác lãi suất GreenSave tháng 12 năm 2028 là bao nhiêu?",
+    "answer": "Không đủ thông tin trong tài liệu.",
+    "evidence": []
+  }
+]

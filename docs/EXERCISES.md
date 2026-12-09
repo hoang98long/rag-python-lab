@@ -1,11 +1,14 @@
-# Bài tập
+# Bài tập ngắn và câu hỏi tương tác
 
-1. (2đ) Dùng cùng câu hỏi và cùng context để so prompt cơ bản/grounded. Đánh giá đúng, có căn cứ, citation hỗ trợ hay không, và từ chối hợp lý. Chụp output thật.
-2. (2đ) Đổi chunk size 200/350/500, k=1/3/5. Chạy 12_chunk_experiments.py, chọn cấu hình trên dev và giải thích tradeoff. Không tune trên test.
-3. (2đ) So sánh dense/BM25/MMR/hybrid ở cùng k. Thử truy vấn có `json.loads`, `ensure_ascii=False`, và câu diễn đạt gián tiếp. Đo Hit/MRR/Evidence trên dev.
-4. (2đ) Rerank top-10 -> top-3. So sánh với top-3 trước rerank từ cùng candidate pool; nếu model thật không dùng được, trình bày giới hạn, không bịa kết quả.
-5. (2đ) Viết lại truy vấn và chạy Corrective workflow. Thử một câu ngoài phạm vi, một câu nhiều vế. Giải thích trace; ghi nhận latency và đề xuất cải tiến.
+1. In Document, metadata và 2 chunk. Đổi chunk size trong bài thực nghiệm ngoài giờ. Giải thích vì sao overlap không bảo đảm đúng N ký tự. Đáp án: splitter ưu tiên ranh giới văn bản; overlap chỉ là mục tiêu.
+2. So LLM thuần và Naive trên cùng model/câu hỏi. RAG có train lại LLM? Không, thêm context khi inference.
+3. In vector và số chiều. Vì sao dùng cùng embedding model? Để query/document ở cùng không gian; cùng dimension chưa đủ.
+4. In citation ID, trang và đoạn trích. Có thể nhờ LLM tự đoán số trang? Không, metadata phải đi cùng chunk. ID hợp lệ không chứng minh faithfulness.
+5. Thử prompt basic/grounded trên câu ngoài tài liệu. Nếu Naive vẫn đúng hoặc cùng từ chối, ghi kết quả thật, không buộc baseline sai.
+6. Thử K=1, K=5 và MMR. Tăng K luôn tốt? Không, nhiễu và chi phí tăng. MMR cân bằng liên quan/đa dạng.
+7. Tìm mã VT-TT-05 với dense/BM25/hybrid. Tại sao RRF không cộng score? Vì mỗi retriever có thang điểm khác nhau.
+8. In cùng candidate pool trước/sau rerank. Rerank có tìm lại chunk không có trong pool? Không.
+9. Rewrite một câu giữ số, ngày, điều kiện. Có thể làm giảm chất lượng? Có, vì vậy giữ query gốc.
+10. Đánh giá dev trên cùng K, model; chấm 2 câu theo gold/evidence. Advanced luôn tốt hơn? Không, phải đo cả chất lượng và latency.
 
-Nộp: code thay đổi, lệnh chạy, kết quả raw và nhận xét. Với dữ liệu mới bổ sung metadata/source và câu hỏi tham chiếu. Benchmark test chỉ chạy sau khi khóa cấu hình. Thêm bài tùy chọn: thử cost FP/FN bằng 11_tune_threshold.py; trình bày cổng từ chối không đồng nghĩa chất lượng LLM.
-
-Bài bổ sung ChromaDB: chạy `01_index.py` hai lần, kiểm tra `added=0` lần thứ hai; xem `13_inspect_db.py`, sau đó đổi `--size 200 --overlap 40` và giải thích vì sao có collection mới. Kiểm tra metadata filter và phân biệt cosine distance với cosine similarity.
+Nộp notebook output thật, bảng retrieval và nhận xét. Không nộp API key. Có thể nộp trạng thái chưa chạy nếu không có key, không giả lập kết quả.
